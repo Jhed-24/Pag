@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../strumhub"
+		},
+		{
+			"path": "../../../../Users/Palaganas Jhedrick/Downloads/CC104DSA_CRUD"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "CC104DSA_CRUD",
+		"cSpell.words": [
+			"Jhedrick"
+		]
+	}
+}
